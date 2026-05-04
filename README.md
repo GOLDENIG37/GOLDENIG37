@@ -1,6 +1,6 @@
-# Hey, I'm Golden
+# Hey, I'm Gospel
 
-I spent about three years doing frontend work — React, TypeScript, building the kind of dashboards and internal tools that data teams actually use every day. I was good at it, but I kept noticing I was more interested in what the data *said* than how it was displayed.
+Although you would find more people calling me Golden, I spent about three years doing frontend work — React, TypeScript, building the kind of dashboards and internal tools that data teams actually use every day. I was good at it, but I kept noticing I was more interested in what the data *said* than how it was displayed.
 
 That kept happening. I'd finish a dashboard and immediately want to dig into why the numbers looked the way they did. I started running my own queries on our analytics stack after hours, then taught myself Python, then started building actual models. It snowballed from there.
 
